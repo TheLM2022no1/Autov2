@@ -126,8 +126,8 @@ local InterfaceManager = loadstring(game:HttpGet(
 
 --================ WINDOW ==================
 local Window = Fluent:CreateWindow({
-    Title = "Fluent " .. Fluent.Version,
-    SubTitle = "Auto Farm Hub",
+    Title = "โม๊คloop " .. Fluent.Version,
+    SubTitle = "หมอเผลอใจ",
     TabWidth = 160,
     Size = UDim2.fromOffset(580, 460),
     Acrylic = true,
@@ -143,8 +143,8 @@ local Tabs = {
 --================ NOTIFY ==================
 Fluent:Notify({
     Title = "Notification",
-    Content = "Script Loaded Successfully",
-    SubContent = "Auto Farm / Eat / Buy Ready",
+    Content = "มันเล่นหัวใจ",
+    SubContent = "YesKing",
     Duration = 5
 })
 
